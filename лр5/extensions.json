@@ -1,0 +1,20 @@
+[
+    ".txt", ".rtf", ".md", ".xml",
+    ".doc", ".docx", ".odt",
+    ".xls", ".xlsx", ".csv", ".ods",
+    ".ppt", ".pptx", ".odp",
+    ".pdf", ".djvu",
+    ".fb2", ".epub", ".mobi",
+    ".jpg", ".jpeg", ".png", ".bmp", ".gif", ".tif", ".tiff", ".heif",
+    ".svg", ".cdr", ".eps",
+    ".psd", ".b3d", ".fbx", ".stl",
+    ".mp3", ".wav", ".flac", ".aac", ".m4a", ".ogg", ".midi",
+    ".mp4", ".mkv", ".avi", ".mov", ".wmv", ".flv", ".mpeg",
+    ".zip", ".rar", ".7z", ".tar", ".gz", ".gzip", ".tgz",
+    ".iso", ".bin", ".cue",
+    ".exe", ".msi", ".com", ".bat", ".jar", ".apk", ".ipa",
+    ".dll", ".sys", ".ini", ".bak", ".tmp",
+    ".c", ".cpp", ".h", ".hpp", ".py", ".js", ".php", ".rb",
+    ".html", ".htm", ".mht", ".mhtml", ".css", ".json", ".torrent",
+    ".db", ".mdb", ".accdb", ".dbf"
+]
