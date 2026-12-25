@@ -4,7 +4,7 @@ import csv
 id_p = r'(?<= )[0-9]+(?= )'
 surname_p = '[A-Z][a-z]+'
 email_p = r'[A-Za-z0-9.-]+@[A-Za-z0-9.-]+\.[A-Za-z0-9.-]+'
-site_p = 'http[s]*://[^ ]+'
+site_p = 'http[s]{0,1}://[^ ]+'
 date_p = '[0-9]{4}-[0-9]{2}-[0-9]{2}'
 
 with open('task3.txt') as in_file:
